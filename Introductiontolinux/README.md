@@ -11,6 +11,7 @@ Link format used in the course text:
 
 | File | Module | Section |
 |---|---|---|
+| intlincover | - | Course cover (Details tab) |
 | intlindesk | 1 | Linux intro |
 | intlintimeline | 1 | The story of Linux |
 | intlinopensrc | 1 | Open source explained |
