@@ -28,3 +28,14 @@ Link format used in the course text:
 | linfilcatless | 3 | Read files: cat and less |
 | linfilcpmv | 3 | Copy, move and rename |
 | linfilrm | 3 | Delete safely with rm |
+| linfiltab | 4 | Tab: the magic key |
+| linfilhistory | 4 | history: your command diary |
+| linfilfind | 4 | find: where is my file? |
+| linfilgrep | 4 | grep: which file says that? |
+| linfiltar | 4 | zip and tar: pack it up |
+| linfilman | 4 | Help is built in |
+| linfilmissions | 5 | Your mission plan |
+| linfilsort | 5 | Mission 2: Sort everything |
+| linfildetective | 5 | Mission 3: Find the lost letter |
+| linfilpack | 5 | Missions 4 and 5: Pack and clean up |
+| linfilroadmap | 5 | Look how far you've come |
