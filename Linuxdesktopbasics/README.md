@@ -1,7 +1,7 @@
 # Linux Desktop Basics - course pictures
 
 Pictures for the free Shellis course "Linux Desktop Basics" (course 2 of the Linux path).
-All pictures are original diagrams made for Shellis (no copied or third-party images), 1200 x 675, WebP.
+All pictures are original diagrams made for Shellis (no copied or third-party images), 1800 x 1012, WebP.
 
 Naming rule (same as the dashboard): course abbreviation + short topic.
 Course "Linux Desktop Basics" -> `lindes`. Example: Module 1 "Top Bar" -> `lindestopbar.webp`.

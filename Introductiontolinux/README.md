@@ -1,7 +1,7 @@
 # Introduction to Linux - course pictures
 
 Pictures for the free Shellis course "Introduction to Linux" (5 modules).
-All pictures are original diagrams made for Shellis (no copied or third-party images), 1200 x 675, WebP.
+All pictures are original diagrams made for Shellis (no copied or third-party images), 1800 x 1012, WebP.
 
 Naming rule (same as the dashboard): course abbreviation + short topic.
 Course "Introduction to Linux" -> `intlin`. Example: Module 1 "The story of Linux" -> `intlintimeline.webp`.
