@@ -1,7 +1,7 @@
 # Linux Files, Folders and Terminal - course pictures
 
 Pictures for the free Shellis course "Linux Files, Folders and Terminal" (course 3 of the Linux path).
-All pictures are original diagrams made for Shellis (no copied or third-party images), 1200 x 675, WebP.
+All pictures are original diagrams made for Shellis (no copied or third-party images), 1800 x 1012, WebP.
 
 Naming rule (same as the dashboard): course abbreviation + short topic.
 Course "Linux Files, Folders and Terminal" -> `linfil`. Example: Module 1 "file tree" -> `linfiltree.webp`.
